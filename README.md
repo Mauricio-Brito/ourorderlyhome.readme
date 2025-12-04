@@ -1,10 +1,11 @@
-# ourorderlyhome.readme
-# Desafio dio vibe coding
-# 💸 App de Organização de Finanças Familiar com Vibe Coding
+# 💸 Our Orderly Home — App de Organização de Finanças Familiar  
+### Desafio DIO — Vibe Coding  
 
-###  Entregando o Desafio na DIO
+---
 
-# MEU PROMPT FINAL (PRD), refinado no Copilot
+## 🎯 Entregando o Desafio na DIO  
+
+### 📌 Prompt Final (PRD) — Refinado no Copilot  
 
 ```markdown
 # PRD – App de Finanças Pessoais Conversacional (com Design Universal)
@@ -57,79 +58,80 @@ A solução deve seguir os princípios de **Design Universal**, garantindo que o
 - Garantir que a comunicação seja inclusiva e compreensível para diferentes perfis.
 ```
 
-# Prints ou pequenos vídeos das interações com a IA;
+---
 
-## Prints do app
+## 📷 Prints do App  
 
-<img width="494" height="638" alt="aba relatorio2 app ourordelyhome mauricio brito" src="https://github.com/user-attachments/assets/07bfaea9-924f-4d2f-b2f8-dff7c1e3abd7" />
-<img width="476" height="635" alt="aba relatorio1 app ourordelyhome mauricio brito" src="https://github.com/user-attachments/assets/7ca413f8-0918-4746-afce-018e9d4a2bda" />
-<img width="1340" height="638" alt="aba extrato app ourordelyhome mauricio brito" src="https://github.com/user-attachments/assets/af747167-ee5e-4354-83eb-8af6ab5be0a4" />
-<img width="536" height="637" alt="aba dicas app ourordelyhome mauricio brito" src="https://github.com/user-attachments/assets/219e5382-35a0-4bc1-9141-721305de155f" />
-<img width="1337" height="641" alt="aba chat app ourordelyhome mauricio brito" src="https://github.com/user-attachments/assets/09a5ee4f-1f96-4df0-9090-0686073d8f09" />
-<img width="1355" height="634" alt="tela home app ourordelyhome mauricio brito" src="https://github.com/user-attachments/assets/cc7fcc18-4d58-455a-9d2a-d41ec0ece69a" />
+<img width="494" height="638" alt="aba relatorio2 app ourordelyhome mauricio brito" src="https://github.com/user-attachments/assets/07bfaea9-924f-4d2f-b2f8-dff7c1e3abd7" />  
+<img width="476" height="635" alt="aba relatorio1 app ourordelyhome mauricio brito" src="https://github.com/user-attachments/assets/7ca413f8-0918-4746-afce-018e9d4a2bda" />  
+<img width="1340" height="638" alt="aba extrato app ourordelyhome mauricio brito" src="https://github.com/user-attachments/assets/af747167-ee5e-4354-83eb-8af6ab5be0a4" />  
+<img width="536" height="637" alt="aba dicas app ourordelyhome mauricio brito" src="https://github.com/user-attachments/assets/219e5382-35a0-4bc1-9141-721305de155f" />  
+<img width="1337" height="641" alt="aba chat app ourordelyhome mauricio brito" src="https://github.com/user-attachments/assets/09a5ee4f-1f96-4df0-9090-0686073d8f09" />  
+<img width="1355" height="634" alt="tela home app ourordelyhome mauricio brito" src="https://github.com/user-attachments/assets/cc7fcc18-4d58-455a-9d2a-d41ec0ece69a" />  
 
-## Interações Lovable
- - crie um app de finanças pessoais com base no seguinte PRD (documento de requisitos do produto): PRD – App de Finanças Pessoais Conversacional (com Design Universal)
-   - PRD:  
- - Queria incluir um login para acesso, uma vez que é para uso pessoal, além disso tentei criar uma meta especifica para um período futuro (reserva para férias 2000) e ele não criou o objetivo. O app também veio com dados modelo pré-preenchidos, não consegui resetar para ficar somente meus registro. Poderia ajustar estas alterações?
-  - queria acrescentar na tela inicial do app a situação do controle, como saldo total, saldo de entradas e saldo de saídas, assim como saldo das metas, com a opção de clicar e direcionar para aba específica de cada função. O relatório gráfico não está funcionando como deveria, quando categorizado o registro, deveria incluir e segregar o valor adicionado ou retirado conforme classificação descrita para compor o relatório e grafico.
- - Inclua a função extrato trazendo o resumo de todas as transações por período mensal e a opção de editá-lo. a categorização dos eventos ainda não está funcionando, exemplos:
-mercado, açougue, padaria - alimentação
-clube, quadra, academia - lazer
-escola, livraria, dio - educação
-netflix, spotfy, disney - streaming quero adicionar a função também de segmentação do extrato por agente, explico: -trata-se de um app de controle financeiro residencial, no registro do evento quero poder registrar o evento e o autor, nas entradas e saidas mantenha somente a ação crédito e débito, mas no relatório de acompanhamento registre a ação por autor separadamente, para controle familiar, exemplo:
-familia composta por marido, esposa e filho, recebemos o salario do marido - R$ 2000,00; recebemos o salario da esposa - R$ 5000; pagamos a escola do filho R$ 1000; nas entradas e despesas registrar somente os R$ 7000 de entrada e os R$ 1000 de saida, mas no relatorio apresentar entradas marido: R$ 2000; entradas esposa: R$ 5000, saídas filho: R$ 1000.
+---
 
-## Endereço app:
-- https://our-orderly-home.lovable.app/
-  
-# RESUMO **App de Finanças Pessoais** faz;
-  
-## Funcionalidades do App — Our Orderly Home
+## 🤖 Interações com Lovable  
 
-### 1. Registro de transações por linguagem natural
-Permite registrar despesas e receitas diretamente via chat, com frases como:
-- "gastei R$300 em combustível"
-- "recebi R$4000 de salário"
+> Crie um app de finanças pessoais com base no seguinte PRD (documento de requisitos do produto).  
+> Queria incluir um login para acesso, além disso tentei criar uma meta específica para um período futuro (reserva para férias 2000) e ele não criou o objetivo.  
+> O app também veio com dados modelo pré-preenchidos, não consegui resetar para ficar somente meus registros.  
+> Queria acrescentar na tela inicial do app a situação do controle (saldo total, entradas, saídas, saldo das metas) com acesso rápido às abas específicas.  
+> O relatório gráfico não está funcionando como deveria.  
+> Inclua a função extrato trazendo resumo mensal e opção de edição.  
+> Quero adicionar segmentação por agente (ex.: marido, esposa, filho).  
 
-O sistema interpreta automaticamente o valor, a categoria e a descrição da transação.
+🔗 **Resultado Final no Lovable:** [our-orderly-home.lovable.app](https://our-orderly-home.lovable.app)
 
-### 2. Classificação automática
-As transações são categorizadas automaticamente (ex.: Educação, Transporte, Saúde, Outros), com possibilidade de ajuste pelo usuário.
+---
 
-### 3. Visão geral financeira
-Painel com:
-- Saldo atual
-- Total de entradas e saídas
-- Progresso em metas financeiras
-- Acesso rápido a relatórios completos
+## 📊 Funcionalidades do App — Our Orderly Home  
 
-### 4. Metas financeiras
-- Definição de metas personalizadas (ex.: economizar R$2400)
-- Acompanhamento visual do progresso com indicadores percentuais e valores acumulados
+### 1. Registro de transações por linguagem natural  
+- "gastei R$300 em combustível"  
+- "recebi R$4000 de salário"  
 
-### 5. Relatórios por membro da família
-- Entradas e saídas atribuídas a membros específicos (ex.: Pai, Filho, Esposa, Marido)
-- Relatórios mensais detalhados por pessoa e por categoria
+### 2. Classificação automática  
+- Categorias como Educação, Transporte, Saúde, Streaming etc.  
 
-### 6. Extrato detalhado
-- Lista de transações com data, valor, categoria, membro da família e opções de edição
-- Visualização clara e organizada das movimentações
+### 3. Visão geral financeira  
+- Saldo atual  
+- Entradas e saídas  
+- Progresso em metas  
 
-### 7. Dicas financeiras personalizadas
-- Sugestões práticas de economia e organização
-- Mensagens do “Agente Financeiro” com base nos hábitos do usuário
-- Exemplos: regra 50-30-20, incentivo ao registro constante de despesas
+### 4. Metas financeiras  
+- Definição de metas personalizadas  
+- Acompanhamento visual com indicadores  
 
-### 8. Design Universal
-- Interface clara, acessível e intuitiva
-- Linguagem simples e exemplos práticos
-- Navegação por ícones: Início, Chat, Extrato, Relatórios, Dicas
+### 5. Relatórios por membro da família  
+- Entradas e saídas atribuídas a membros específicos  
+- Relatórios mensais detalhados  
 
-- Reflexão:
-  - O que funcionou bem?
-   - A interação por liguagem natural simplifica muito a criação e edição, o uso do copilot na criação do PRD reduziu bastante a interação com o Lovable pois gerou o prompt bem mais efetivo.
-  - O que não funcionou como o esperado?
-   - Nos primeiros pedidos ao lovable muitos funções solicitadas não foram implementadas, exigindo mais interações para refinamento, ou seja, mais de um dia de créditos de interação para finalizar, mas de resto, tudo conforme o esperado.
-  - O que aprendeu sobre conversar com IAs?
-   - O uso de linguagem natural e o vibe coding além de ser prático, natural e objetivo é muito divertido, olha, bem mais interessante do que eu pensava.
+### 6. Extrato detalhado  
+- Lista de transações com data, valor, categoria e membro da família  
+- Opções de edição  
+
+### 7. Dicas financeiras personalizadas  
+- Sugestões práticas de economia  
+- Mensagens do “Agente Financeiro”  
+
+### 8. Design Universal  
+- Interface clara e acessível  
+- Navegação intuitiva por ícones  
+
+---
+
+## 📝 Reflexão  
+
+### ✅ O que funcionou bem  
+- Interação por linguagem natural simplificou muito a criação e edição.  
+- Uso do Copilot para PRD reduziu bastante a interação com Lovable.  
+
+### ⚠️ O que não funcionou como esperado  
+- Algumas funções solicitadas não foram implementadas de imediato.  
+- Exigiu várias interações para refinamento.  
+
+### 💡 O que aprendi sobre conversar com IAs  
+- Linguagem natural e vibe coding tornam o processo prático, divertido e objetivo.  
+
+Quer que eu também prepare uma **versão enxuta** (um resumo mais curto e direto) para ser usada como apresentação rápida do projeto?
